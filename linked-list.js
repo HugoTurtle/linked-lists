@@ -21,13 +21,11 @@ export default class LinkedList {
     }
     size() {
         let node = this.head;
-        let size = 1;
+        let size = 0;
 
-        if(!this.head) return 0;
-
-        while(node.next) {
-            node = node.next;
+        while(node) {
             size++;
+            node = node.next;
         }
         return size;
     }
