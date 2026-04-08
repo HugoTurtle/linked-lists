@@ -19,4 +19,16 @@ export default class LinkedList {
         this.head = node;
         node.next = temp;
     }
+    size() {
+        let node = this.head;
+        let size = 1;
+
+        if(!this.head) return 0;
+
+        while(node.next) {
+            node = node.next;
+            size++;
+        }
+        return size;
+    }
 }
