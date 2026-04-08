@@ -31,4 +31,8 @@ export default class LinkedList {
         }
         return size;
     }
+    getHead() {
+        if(!this.head) return undefined;
+        return this.head.data;
+    }
 }
