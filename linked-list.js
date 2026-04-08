@@ -14,4 +14,9 @@ export default class LinkedList {
         }
 
     }
+    prepend(node) {
+        let temp = this.head;
+        this.head = node;
+        node.next = temp;
+    }
 }
