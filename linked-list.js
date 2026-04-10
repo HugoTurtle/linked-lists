@@ -53,4 +53,12 @@ export default class LinkedList {
         }
         return undefined;
     }
+    pop(){
+        if(!this.head) return undefined;
+        
+        let headValue = this.head.data;
+        this.head = this.head.next;
+
+        return headValue;
+    }
 }
