@@ -42,4 +42,15 @@ export default class LinkedList {
             node = node.next;
         }
     }
+    at(index) {
+        let counter = 0;
+        let node = this.head;
+
+        while(node) {
+            if(counter === index) return node.data;
+            counter++;
+            node = node.next
+        }
+        return undefined;
+    }
 }
