@@ -33,4 +33,13 @@ export default class LinkedList {
         if(!this.head) return undefined;
         return this.head.data;
     }
+    getTail() {
+        if(!this.head) return undefined;
+
+        let node = this.head;
+        while(node) {
+            if(!node.next) return node.data;
+            node = node.next;
+        }
+    }
 }
