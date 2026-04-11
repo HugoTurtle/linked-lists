@@ -1,1 +1,2 @@
 # linked-lists
+This project demonstrates a solid understanding of the linked list data structure by implementing a custom LinkedList class in JavaScript. It includes core operations such as insertion, deletion, traversal, and search, highlighting how nodes are connected and managed through pointers.
