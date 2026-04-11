@@ -69,4 +69,15 @@ export default class LinkedList {
         }
         return false;
     }
+    findIndex(value){
+        let node = this.head;
+        let counter = 0;
+        
+        while(node) {
+            if(value === node.data) return counter;
+            counter++;
+            node = node.next;
+        }
+        return -1;
+    }
 }
