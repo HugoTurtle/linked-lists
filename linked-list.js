@@ -61,4 +61,12 @@ export default class LinkedList {
 
         return headValue;
     }
+    contains(value) {
+        let node = this.head;
+        while(node) {
+            if(value === node.data) return true;
+            node = node.next;
+        }
+        return false;
+    }
 }
