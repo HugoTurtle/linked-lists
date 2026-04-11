@@ -72,12 +72,24 @@ export default class LinkedList {
     findIndex(value){
         let node = this.head;
         let counter = 0;
-        
+
         while(node) {
             if(value === node.data) return counter;
             counter++;
             node = node.next;
         }
         return -1;
+    }
+    toString() {
+        let node = this.head;
+        let string = "";
+        if(!this.head) return string;
+
+        while(node) {
+            string += `(${node.data}) -> `
+            if(!node.next) string += "null"
+            node = node.next;
+        }
+        return string;
     }
 }
